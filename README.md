@@ -1,0 +1,1 @@
+An implementation of a (2, n) visual cryptography scheme in javascript (p5.js)
